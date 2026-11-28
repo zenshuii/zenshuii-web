@@ -4,8 +4,9 @@ import { company } from '@/data/company';
 import {
   TbMail,
   TbBrandInstagram,
-  TbBrandFacebook,
   TbBrandYoutube,
+  TbBrandTiktok,
+  TbBrandFacebook,
 } from 'react-icons/tb';
 
 export function Footer() {
@@ -38,24 +39,36 @@ export function Footer() {
             />
           </Link>
           <Link
-            href="https://www.facebook.com/zenshuiistudios"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Facebook"
-            className="group inline-flex h-11 w-11 items-center justify-center rounded-full text-(--color-on-surface) transition-colors duration-150 hover:bg-(--color-surface-raised) hover:text-(--color-accent) focus-visible:ring-2 focus-visible:ring-(--color-accent) focus-visible:ring-offset-2 focus-visible:ring-offset-(--color-surface-1) focus-visible:outline-none">
-            <TbBrandFacebook
-              size={24}
-              strokeWidth={1.5}
-              className="opacity-80 transition-transform duration-200 group-hover:scale-110 group-hover:text-(--color-accent) group-hover:opacity-100"
-            />
-          </Link>
-          <Link
             href="https://youtube.com/@zenshuiistudios"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="YouTube"
             className="group inline-flex h-11 w-11 items-center justify-center rounded-full text-(--color-on-surface) transition-colors duration-150 hover:bg-(--color-surface-raised) hover:text-(--color-accent) focus-visible:ring-2 focus-visible:ring-(--color-accent) focus-visible:ring-offset-2 focus-visible:ring-offset-(--color-surface-1) focus-visible:outline-none">
             <TbBrandYoutube
+              size={24}
+              strokeWidth={1.5}
+              className="opacity-80 transition-transform duration-200 group-hover:scale-110 group-hover:text-(--color-accent) group-hover:opacity-100"
+            />
+          </Link>
+          <Link
+            href="https://www.tiktok.com/@zenshuiistudios"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="TikTok"
+            className="group inline-flex h-11 w-11 items-center justify-center rounded-full text-(--color-on-surface) transition-colors duration-150 hover:bg-(--color-surface-raised) hover:text-(--color-accent) focus-visible:ring-2 focus-visible:ring-(--color-accent) focus-visible:ring-offset-2 focus-visible:ring-offset-(--color-surface-1) focus-visible:outline-none">
+            <TbBrandTiktok
+              size={24}
+              strokeWidth={1.5}
+              className="opacity-80 transition-transform duration-200 group-hover:scale-110 group-hover:text-(--color-accent) group-hover:opacity-100"
+            />
+          </Link>
+          <Link
+            href="https://www.facebook.com/zenshuiistudios"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+            className="group inline-flex h-11 w-11 items-center justify-center rounded-full text-(--color-on-surface) transition-colors duration-150 hover:bg-(--color-surface-raised) hover:text-(--color-accent) focus-visible:ring-2 focus-visible:ring-(--color-accent) focus-visible:ring-offset-2 focus-visible:ring-offset-(--color-surface-1) focus-visible:outline-none">
+            <TbBrandFacebook
               size={24}
               strokeWidth={1.5}
               className="opacity-80 transition-transform duration-200 group-hover:scale-110 group-hover:text-(--color-accent) group-hover:opacity-100"
