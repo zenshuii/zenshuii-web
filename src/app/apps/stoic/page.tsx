@@ -86,7 +86,7 @@ export default function StoicAppPage() {
                       Stoic
                     </span>
                     <span className="text-xs font-medium text-(--color-text-muted)">
-                      22:22
+                      9:41
                     </span>
                   </div>
                   <div className="mt-9">
